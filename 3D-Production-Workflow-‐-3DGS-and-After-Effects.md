@@ -1,5 +1,11 @@
 # The Master 3D Production Workflow
 
+Workflow Overview: The Master 3D Production Pipeline
+
+This section details our core technical pipeline for marrying live-action green screen talent with 3D Gaussian Splatting (3DGS) environments using After Effects and the Irrealix plugin. This desktop-driven production workflow bridges the gap between traditional video capture and spatial environments by treating a flat .ply point-cloud file as an active, responsive 3D set.
+
+Rather than relying on resource-heavy 3D engines or complex post-production suites, this streamlined six-step process utilizes standard camera tracking mechanics to lock a presenter onto a fixed 3D ground plane. By tightly isolating video clips from the start, managing system memory, and anchoring spatial coordinates directly to the actor's feet, the workflow establishes flawless parallax. The result is a highly immersive, high-fidelity spatial environment where the camera moves naturally and the actor remains perfectly pinned to the virtual floor.
+
 ## Step 1: Set Up the Base Composition
 
 1. Open After Effects and go to **Composition > New Composition**.
