@@ -19,6 +19,10 @@ This wiki page serves as a centralized gallery showcasing our dual-track impleme
 * **Summary:** A fast-paced, practical overview of tool functionality and asset integration. This entry provides a direct look at the desktop production pipeline, mapping out a step-by-step workflow for current execution.
 * **👉 Link:** [View Track 1 Case Study / Resource]
 
+### How to Create an Interactive 3D Gaussian Splat From 1 Image
+* **Summary:** A technical breakdown showing how to generate an entire 3D Gaussian Splatting environment from a single AI-generated or reference image using a Claude/GitHub/World Labs script automation pipeline. It covers how to import the resulting `.ply` into real-time engines like Unreal Engine 5 or Cinema 4D, demonstrating how single-image spatial generation can drastically accelerate environment creation for virtual production over traditional 3D modeling loops.
+* **👉 Link:** https://www.youtube.com/watch?v=dlbU7kZmlwY
+
 ---
 
 ## 🥽 Track 2 Examples: Immersive Media Optimization for VR
