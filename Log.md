@@ -1,5 +1,6 @@
 # 7/17/26
 * Created 3DGS+Actor explainer video https://github.com/user-attachments/assets/2a405bac-7774-41a5-a61d-6e9fe399eb4e
+* Reviewed and analyzed "The Soloist" https://github.com/RutgersGRID/virtual-production/wiki/VR-Analaysis:-The-Soloist-(Production-and-Instructional-Takeaways)
 
 # 7/16/26
 * Created repository and wiki to easily share updates and materials
