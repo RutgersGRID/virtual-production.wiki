@@ -1,4 +1,4 @@
-7/16/26
+# 7/16/26
 * Created repository and wiki to easily share updates and materials
 * Home page
 * 3DGS Environment + After Effects step by step guide
