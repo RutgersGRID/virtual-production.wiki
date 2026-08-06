@@ -1,4 +1,17 @@
-#7/23/26
+# 8/6/2026
+* Shot 180 VR interview with Omar - this time used lavs, and lighting, and intentional location
+* quality is much nicer
+* added captions - found that it is important to set the text farther back (8ft) for eyes not to cross
+* uploaded to youtube - https://www.youtube.com/watch?v=sftyRJCCH8U 
+* Youtube makes it a normal video without headset, and switches to vr mode when viewed in a headset
+* looking into 3d animations 
+* analyzed youtube channel hugh hou's Versailles series https://www.youtube.com/watch?v=VJUGeaLDA3E&t=70s  
+* They use a tasteful combination of stills, slow movement, animations, text overlays etc
+* they used this $5000 setup https://www.bhphotovideo.com/c/product/1776904-REG/canon_5077c017_eos_r5_c_vr.html
+* lens: https://www.bhphotovideo.com/c/product/1665911-REG/canon_5554c002_rf_5_2mm_f_2_8l_dual.html
+* reviewed animation for vr video from gdc vault https://www.gdcvault.com/play/1027372/Animation-for
+
+# 7/23/26
 * Shot 180VR interview with Insta360Evo (simple setup, no mic, default settings, loud room)
 * Edited interview - added VR text, and video on top of footage
 * Camera settings could be higher res
