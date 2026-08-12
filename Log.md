@@ -1,3 +1,10 @@
+# 8/12/2026
+* Struggled with preparing gaussian splat in after effects so I can add splat to VR 180 video. 
+* Created step by step guide for prepping 3DGS in after effects in wiki which needs updating. 
+* Experimented with Gracia VR again - it sounds possible to view your own splats in viewer but there are too many steps and doesn't seem likely you can share easily
+* Reviewed splats in supersplat on VR headset. Pros: Easily share splats on headsets. Cons: framerate is terrible. 
+
+
 # 8/6/2026
 * Shot 180 VR interview with Omar - this time used lavs, and lighting, and intentional location
 * quality is much nicer
