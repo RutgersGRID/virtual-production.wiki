@@ -1,100 +1,91 @@
-# Complete Guide: Rendering Gaussian Splats to YouTube 360° VR using After Effects & irrealix
+# Comprehensive Guide: Rendering Gaussian Splats to VR 180 3D Video
+
+This guide covers the complete end-to-end workflow for taking a Gaussian splat from After Effects (using the irrealix plugin) and rendering it into a true, distortion-free **Stereoscopic VR 180 3D** video ready for Meta Quest or YouTube VR.
 
 ---
 
-## Phase 1: After Effects & irrealix Setup
+## Phase 1: Dual-Camera Setup in After Effects
 
-### Step 1: Enable Script Permissions
-1. Go to **Edit > Preferences > Scripting & Expressions** (Windows) or **After Effects > Settings > Scripting & Expressions** (macOS).
-2. Check **"Allow Scripts to Write Files and Access Network"**.
-3. Click **OK**. *(This gives the built-in ExtendScript tool permission to write temporary stitching cache files).*
+### Step 1: Create the Working Scene Comp
+1. Create a **New Composition** (`Ctrl+N` / `Cmd+N`).
+2. Set **Width:** `3840`, **Height:** `2160` (16:9 4K).
+3. Name it **`Splat_Scene_Comp`**.
 
-### Step 2: Create a New Composition
-1. Go to **Composition > New Composition** (`Ctrl+N` / `Cmd+N`).
-2. Set **Width:** `3840`, **Height:** `2160` (or `4096 x 2048`).
-3. Set your **Frame Rate** and **Duration**. Name it `Working Comp`.
-4. Click **OK**.
+### Step 2: Set Up the Gaussian Splat Layer
+1. Create a **New Solid** (`Layer > New > Solid`) named `Splat Layer`.
+2. Apply **Effect > irrealix > Gaussian Splatting**.
+3. Point the plugin to your `.ply` asset layer in the timeline.
+4. Turn **OFF** the eye icon on the raw `.ply` file layer. Leave `[Splat Layer]` set to **Parent: None** and **3D Switch: OFF** (irrealix tracks the active camera natively).
 
-### Step 3: Create a Solid & Apply irrealix
-1. Go to **Layer > New > Solid** (`Ctrl+Y` / `Cmd+Y`). Name it `Splat Layer`.
-2. With the solid selected, apply **Effect > irrealix > Gaussian Splatting**.
-3. In the **Effect Controls** panel, click to select your `.ply` file.
-
----
-
-## Phase 2: Building the VR 360 Environment
-
-### Step 4: Run "Add 3D Edit" in VR Comp Editor
-1. Open **Window > VR Comp Editor**.
-2. Click **Add 3D Edit**.
-3. Set up the dialog box parameters:
-   * **Select a composition:** Select `Working Comp` from the dropdown (do **not** leave on `<Blank>`).
-   * **Comp Width:** `3840` or `4096`.
-   * **Aspect Ratio:** `16:9` or `2:1`.
-   * **Camera Settings:**
-     * [x] **Use 2-node camera**
-     * [x] **Use 3D null camera control** *(This automatically creates the `VR Master Cam Controller` Null)*
-     * [ ] **Center camera** (Unchecked)
-   * **Advanced Settings:**
-     * [x] **I am using 3D plugins** *(Crucial for irrealix to render across all 6 faces of the cube map)*
-     * [ ] **Use edge blending** (Unchecked)
-     * [ ] **Source footage has alpha** (Unchecked)
-4. Click **Add 3D Edit**.
-5. Check your **Project Panel** to confirm two new compositions were generated:
-   * **`Working Comp Edit`** (Your main 3D workspace)
-   * **`Working Comp Output`** (Your final 360 stitched equirectangular comp)
+### Step 3: Build the Stereo Camera Rig
+1. **Create the Controller Null:**
+   * Go to **Layer > New > Null Object** and name it **`Master Cam Controller`**.
+   * Turn **ON** its **3D Layer switch**.
+2. **Create Left & Right Cameras:**
+   * Go to **Layer > New > Camera** (Two-Node Camera, wide focal length e.g., $12\text{mm} - 15\text{mm}$ / $110^\circ - 120^\circ$ FOV). Name it **`Camera_Left`**.
+   * Duplicate it (`Ctrl+D` / `Cmd+D`) and rename to **`Camera_Right`**.
+   * Parent **both** cameras to **`Master Cam Controller`**.
+3. **Offset the X Positions (Inter-pupillary Distance):**
+   * Select a camera and press **`P`** to reveal Position `[X, Y, Z]`.
+   * With default center at `1920`:
+     * Set **`Camera_Left` X Position:** **`1916.85`**
+     * Set **`Camera_Right` X Position:** **`1923.15`**
+4. Animate your move by keyframing **`Master Cam Controller`**'s Position and Y-Rotation.
 
 ---
 
-## Phase 3: Workspace Verification & Camera Rigging
+## Phase 2: Exporting Individual Eyes
 
-### Step 5: Verify Layer Hierarchy in `Working Comp Edit`
-Double-click **`Working Comp Edit`** to open it. Ensure your layers are stacked in this exact top-to-bottom order:
-
-1. **`VR Master Cam Controller`** (3D Null Layer — 3D Cube icon **ON**)
-2. **`VR 3D Edit Camera`** (Two-Node Camera Layer — Parented to `VR Master Cam Controller`)
-3. **`Splat Layer`** (2D Solid Layer — 3D Cube icon **OFF**)
-
----
-
-### Step 6: Verify Connections (If Motion Isn't Registering)
-If moving `VR Master Cam Controller` doesn't move the splat in the viewer, check these 3 settings:
-
-1. **Comp Viewport:** Ensure the view dropdown at the bottom center of your Program Monitor is set to **Active Camera** (not *Front*, *Top*, or *Custom View*).
-2. **irrealix Camera Linking:** Select `Splat Layer`, look at **Effect Controls**, and make sure the plugin's internal camera selection is set to **Active Camera** (or explicitly linked to `VR 3D Edit Camera`).
-3. **Keep Native 3D OFF:** Ensure the 3D Layer switch (cube icon) on the `Splat Layer` is **turned OFF**. *(irrealix calculates 3D space internally; turning AE's native 3D layer switch on overrides the plugin's projection).*
+1. **Export Left Eye:**
+   * Turn **ON** `Camera_Left` eye icon / Turn **OFF** `Camera_Right`.
+   * Go to **Composition > Add to Render Queue** (`Ctrl+M` / `Cmd+M`).
+   * Export as **QuickTime (ProRes 422 HQ)** named **`Left_Eye_Render.mov`**.
+2. **Export Right Eye:**
+   * Turn **OFF** `Camera_Left` / Turn **ON** `Camera_Right`.
+   * Go to **Composition > Add to Render Queue**.
+   * Export as **QuickTime (ProRes 422 HQ)** named **`Right_Eye_Render.mov`**.
 
 ---
 
-## Phase 4: Animation, Preview & Render
+## Phase 3: Combining into a 2:1 Side-by-Side (SBS) Master
 
-### Step 7: Animate the Camera Move
-1. Select **`VR Master Cam Controller`**.
-2. Press `P` (Position) and `R` (Rotation).
-3. Set keyframes to animate sweeps, orbits, or push-ins through your Gaussian splat.
-4. Press `F9` (**Easy Ease**) to smooth keyframe speed curves and prevent motion sickness in VR headsets.
+To prevent the **"drain hole / polar pinching"** distortion when looking up or down in VR 180, your 16:9 eye renders must sit inside a true $2:1$ equirectangular canvas with vertical padding (letterboxing).
 
-### Step 8: Test the 360 Viewport
-1. Open **`Working Comp Output`**.
-2. Click the **Toggle VR Display** icon (the small HMD headset icon at the bottom of the Comp Viewer).
-3. Click and drag in the viewer to rotate in 360° space and check for seams or unrendered cube faces.
-
-### Step 9: Render the Master File
-1. Select **`Working Comp Output`** in the Project Panel.
-2. Go to **Composition > Add to Adobe Media Encoder Queue**.
-3. Export as **ProRes 422 HQ** or high-bitrate **H.264 / HEVC** (50+ Mbps).
-4. Under Video Settings -> **VR Video**, check **Video is VR** (*Monoscopic*).
-5. Render the video.
+1. Create a **New Composition** (`Ctrl+N` / `Cmd+N`).
+   * **Width:** `7680` *(Double of 3840)*
+   * **Height:** `3840` *(True $2:1$ VR 180 canvas ratio)*
+   * Name it **`VR180_SideBySide_Master`**.
+2. Drag `Left_Eye_Render.mov` and `Right_Eye_Render.mov` into this timeline.
+3. Select each layer, press **`P`**, and set exact coordinates:
+   * **`Left_Eye_Render.mov` Position:** **`[ 1920 , 1920 ]`** *(Centers left video in the left half)*
+   * **`Right_Eye_Render.mov` Position:** **`[ 5760 , 1920 ]`** *(Centers right video in the right half)*
+   *(Note: The black bars on the top and bottom pad out the poles so the image doesn't get sucked into a funnel overhead).*
+4. Export this composition via **Render Queue** or **Adobe Media Encoder** as **ProRes 422 HQ** or high-bitrate **H.265/HEVC** named **`Splat_VR180_Master.mp4`**.
 
 ---
 
-## Phase 5: Premiere Pro & YouTube Upload
+## Phase 4: Tagging VR Properties in Premiere Pro
 
-### Step 10: Assembly & Export for YouTube
-1. (Optional) Import your rendered video into Premiere Pro to edit audio, add 2D/3D titles, or make color adjustments.
-2. Go to **File > Export > Media** (`Ctrl+M` / `Cmd+M`).
-3. Set Format to **H.264** or **HEVC (H.265)**.
-4. Scroll to the **Video** tab -> **VR Video**:
-   * [x] **Video is VR**
-   * **Frame Layout:** **Monoscopic**
-5. Export and upload to YouTube. YouTube will process the spatial metadata automatically for 360° pan-and-tilt viewing on web/mobile and VR headset playback.
+1. Open **Premiere Pro**, start a new project, and import `Splat_VR180_Master.mp4`.
+2. Right-click the clip in the Project Panel $\rightarrow$ **Modify > VR Properties...**:
+   * **Projection:** `Equirectangular`
+   * **Frame Layout:** **`Stereoscopic - Side by Side`**
+   * **Captured Horizontal View:** **`180`**
+   * **Captured Vertical View:** **`180`**
+3. Right-click the clip again $\rightarrow$ **New Sequence from Clip**.
+4. Go to **File > Export > Media...** (`Ctrl+M` / `Cmd+M`):
+   * **Format:** **`H.265 (HEVC)`** (or H.264).
+   * Under the **Video** tab, scroll to **VR Video**:
+     * Check **☑️ Video is VR**
+     * **Frame Layout:** **`Stereoscopic Side-by-Side`**
+     * **Horizontal Captured View:** **`180`**
+     * **Vertical Captured View:** **`180`**
+   * Confirm output resolution reads **`7680 x 3840`**.
+5. Click **Export**.
+
+---
+
+## Phase 5: Viewing on VR Headsets & YouTube
+
+* **YouTube VR:** Upload the final file directly to YouTube. Give high-res $8\text{K}/5.7\text{K}$ encodes up to an hour to process spatial projections—YouTube will then display it as an immersive VR 180 3D dome.
+* **Meta Quest (Local File):** Transfer the `.mp4` into your Quest's `Movies` folder via USB. In the Quest player, if it ever opens flat, tap the player options menu and switch view mode to **`180° Side-by-Side`**.
