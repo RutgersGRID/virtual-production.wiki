@@ -11,7 +11,7 @@
 * the last version with VR180 support is Insta360_Studio_5.9.10_release_insta360(RC_build1)_20260616_181151_1781604939246
 * youtube supports vr180 for headsets. 
 * youtube supports vR180 pan/tilt controls for desktop and mobile
-*** youtube no longer supports vr cardboard** for vr videos meaning that the setting to split the video to make it viewable on cardboard no longer exists
+* youtube no longer supports vr cardboard for vr videos meaning that the setting to split the video to make it viewable on cardboard no longer exists
 * third party apps that used to split youtube videos like deoVR no longer support that feature
 * Cardboard VR is less accessible 
 * will start exploring kaltura vr features to figure out workflow for faculty
