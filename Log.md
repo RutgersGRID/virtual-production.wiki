@@ -1,3 +1,26 @@
+# 8/19/2026
+* Shot a short "vlog", "ditl", experience to stress test the camera, figure out shoot logistics, experiment with different shots and settings
+* movement is fine, just as long as the brain knows what to expect. moving car for example is ok - person holding camera is not ok
+* exposure settings should be taken into consideration as usual. outdoor scenes with shade and sun can have areas under/overexposed. 
+* most shots should be shot statically - viewers can move their head to look around
+* scenes, overlays, annotations could hang on longer so you allow the viewer to locate and have time to ingest
+* jump cuts may cause disorientation - use fades or something to alleviate sudden jumps
+* just as i've learned that text/overlay elements should be pushed out 7~ feet away from the camera, subjects should be relatively that far away. anything closer causes your eyes to converge, require refocusing and is disorienting
+* The production of insta360evo cameras are discontinued
+* the latest version of insta360 studio doesn't support VR180 which is necessary to process the files 
+* the last version with VR180 support is Insta360_Studio_5.9.10_release_insta360(RC_build1)_20260616_181151_1781604939246
+* youtube supports vr180 for headsets. 
+* youtube supports vR180 pan/tilt controls for desktop and mobile
+*** youtube no longer supports vr cardboard** for vr videos meaning that the setting to split the video to make it viewable on cardboard no longer exists
+* third party apps that used to split youtube videos like deoVR no longer support that feature
+* Cardboard VR is less accessible 
+* will start exploring kaltura vr features to figure out workflow for faculty
+
+
+
+
+
+
 # 8/12/2026
 * Struggled with preparing gaussian splat in after effects so I can add splat to VR 180 video. 
 * Created step by step guide for prepping 3DGS in after effects in wiki which needs updating. 
