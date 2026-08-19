@@ -15,6 +15,10 @@
 * third party apps that used to split youtube videos like deoVR no longer support that feature
 * Cardboard VR is less accessible 
 * will start exploring kaltura vr features to figure out workflow for faculty
+* https://knowledge.kaltura.com/help/360-vr
+* https://learning.kaltura.com/media/How+to+Create+and+Set+a+360+Video/1_rlaefb1g
+* for Kaltura, I'd like to know: 1) Are videos VR Headset ready? 2) Will splitscreen default or fallback to using left eye when not connected to VR headset
+3) Is there a setting for google cardboard if on mobile?
 
 
 
