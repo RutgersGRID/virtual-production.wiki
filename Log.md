@@ -1,3 +1,7 @@
+# 8/24/2026
+* https://www.captures.studio/interactive-capture-tutorial
+* Prepping for end of Sept/Oct ATS workshop with Acadmic Media in Newark
+
 # 8/19/2026
 * Shot a short "vlog", "ditl", experience to stress test the camera, figure out shoot logistics, experiment with different shots and settings
 * movement is fine, just as long as the brain knows what to expect. moving car for example is ok - person holding camera is not ok
