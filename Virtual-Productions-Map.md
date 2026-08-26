@@ -14,7 +14,7 @@
 | Activity | Description | Reference Link |
 |---|---|---|
 | **Animate camera paths** | Keyframe continuous volumetric movement paths through 3D splat scenes. | [SuperSplat](https://superspl.at/) |
-| **Combining splats** | Merge and align multiple separate Gaussian splat scenes or objects into a single scene. | [SuperSplat](https://superspl.at/) |
+| **Combining splats** | Merge and align multiple separate Gaussian splat scenes or objects into a single scene. | [SuperSplat Scene](https://superspl.at/scene/546fe993)
 | **Retroactive Gaussian Splatting** | Process legacy photo or video archives to reconstruct historical scenes or assets into 3D splats. | [Luma Labs](https://lumalabs.ai/dashboard/captures) |
 | **AR** | Overlay volumetric splat captures into real-world augmented reality environments. | [Luma Labs](https://lumalabs.ai/dashboard/captures) |
 | **Use environments in video production** | Integrate splat scenes into stereoscopic VR180 or flat video timelines. | [Luma Labs](https://lumalabs.ai/dashboard/captures) |
