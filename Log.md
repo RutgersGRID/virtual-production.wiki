@@ -1,3 +1,10 @@
+# 8/26/2026
+* Met with an educator - they had gotten gimball and lights for capturing in low light. their course/idea is to ready their students to the workforce, giving them skills in media production, sharing info using tik tok/social media. Their topic is historical preservation, old ruins, sites, art, artifacts, etc. gaussian splats can help bridge the 2 - preserve and make artifacts accessible to the public while creating assets that can be resused for games, animation, videos, etc. 
+* i didscovered that AR feature is not available on desktop (it may havev never been)
+* i discovered that my luma app doesn't allow me to "reshoot" and create animations, and access AR mode
+* i discovered that supersplat studio doesn't have VR editor mode, where i thought it did. i may be thinking of the 3D mesh editor thing
+* talking with the educator, i realized it would be helpful to create a visual map of the paths, possibilites of the "virtual production" paths
+
 # 8/24/2026
 * https://www.captures.studio/interactive-capture-tutorial
 * Prepping for end of Sept/Oct ATS workshop with Acadmic Media in Newark
