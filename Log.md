@@ -3,6 +3,7 @@
 * Working on outline for workshop (TiiP, ATS)
 * Revisiting Eric's work with open splat so that I could understand and also propose splat service hosting solution for faculty/clients - Luma is sunsetted and there are no viable alternatives rn
 * Goal - Run open Splat on local comp 
+* investigate marble and potential to run 4dGS
 
 # 8/26/2026
 * Met with an educator - they had gotten gimball and lights for capturing in low light. their course/idea is to ready their students to the workforce, giving them skills in media production, sharing info using tik tok/social media. Their topic is historical preservation, old ruins, sites, art, artifacts, etc. gaussian splats can help bridge the 2 - preserve and make artifacts accessible to the public while creating assets that can be resused for games, animation, videos, etc. 
