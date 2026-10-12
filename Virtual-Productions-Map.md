@@ -9,6 +9,7 @@
 | **SuperSplat Studio** | Splat editing environment used for spatial annotation and scene animation. | [SuperSplat](https://superspl.at/) |
 | **SuperSplat Editor** | Lightweight tool for cropping, scaling, and cleaning up splat point clouds. | [SuperSplat](https://superspl.at/) |
 | **Lichtfeld** | Open source 3dGS | [website](https://lichtfeld.io/) |
+| **Spirula** | 3DGS | [GitHub](https://github.com/harry7557558/spirula-studio) |
 
 #### Activities
 
