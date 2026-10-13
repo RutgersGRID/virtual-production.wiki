@@ -61,6 +61,7 @@
 | Tool Name | Description | Reference Link |
 |---|---|---|
 | **Insta360 Evo** | Dual-lens camera for capturing stereoscopic VR180 and 360° video. | [Insta360 EVO](https://www.insta360.com/) |
+| **Telemetry Parser** | Parse insv, insp | [Parser on GitHub](https://github.com/AdrianEddy/telemetry-parser) |
 | **Lighting** | Dedicated production lighting setups optimized for spatial scene depth and clarity. | [B&H Video Lighting](https://www.bhphotovideo.com/) |
 | **Microphone** | Spatial or ambisonic audio recording gear for directional sound capture. | [Røde Audio Equipment](https://rode.com/) |
 | **Meta Quest 3** | Standalone 6DoF hardware headset for immersive VR and MR playback. | [Meta Quest](https://www.meta.com/quest/) |
