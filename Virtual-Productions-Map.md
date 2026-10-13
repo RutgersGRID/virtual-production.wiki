@@ -10,6 +10,7 @@
 | **SuperSplat Editor** | Lightweight tool for cropping, scaling, and cleaning up splat point clouds. | [SuperSplat](https://superspl.at/) |
 | **Lichtfeld** | Open source 3dGS | [website](https://lichtfeld.io/) |
 | **Spirula** | 3DGS | [GitHub](https://github.com/harry7557558/spirula-studio) |
+| **Blender** | Blender 5.3 can now render splats | [Blender release notes](https://developer.blender.org/docs/release_notes/5.3/)
 
 #### Activities
 
